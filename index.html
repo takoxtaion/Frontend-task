@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sneakers — Fall Limited Edition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- navbar -->
+<nav>
+  <button class="hamburger" id="menuBtn" aria-label="Open menu">
+    <img src="images/icon-menu.svg" alt="Menu">
+  </button>
+
+  <a href="#" class="nav-logo">
+    <img src="images/logo.svg" alt="sneakers">
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#">Collections</a></li>
+    <li><a href="#">Men</a></li>
+    <li><a href="#" class="active">Women</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <button class="cart-btn" id="cartBtn" aria-label="Cart">
+      <img src="images/icon-cart.svg" alt="Cart">
+      <span class="cart-badge" id="cartBadge">0</span>
+    </button>
+
+    <!-- dropdown -->
+    <div class="cart-dropdown" id="cartDropdown">
+      <div class="cart-header">Cart</div>
+      <div class="cart-body" id="cartBody">
+        <div class="cart-empty" id="cartEmpty">Your cart is empty.</div>
+        <div id="cartItems" style="display:none">
+          <div class="cart-item">
+            <img id="cartItemImg" src="" alt="Product thumbnail">
+            <div class="cart-item-info">
+              Fall Limited Edition Sneakers<br>
+              $125.00 × <span id="cartQtyDisplay">1</span> <strong id="cartTotalDisplay">$125.00</strong>
+            </div>
+            <button class="cart-delete" id="deleteBtn" aria-label="Remove">
+              <img src="images/icon-delete.svg" alt="Remove">
+            </button>
+          </div>
+          <button class="btn-checkout">Checkout</button>
+        </div>
+      </div>
+    </div>
+
+    <img class="avatar" src="images/image-avatar.png" alt="User avatar">
+  </div>
+</nav>
+
+<!-- mobile nav -->
+<div class="mobile-overlay" id="mobileOverlay"></div>
+<nav class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" id="menuClose">
+    <img src="images/icon-close.svg" alt="Close menu">
+  </button>
+  <ul>
+    <li><a href="#">Collections</a></li>
+    <li><a href="#">Men</a></li>
+    <li><a href="#">Women</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+
+<main>
+  <!-- photos -->
+  <div class="gallery">
+    <div class="main-image-wrap" id="mainImageWrap">
+      <img id="mainImg" src="" alt="Fall Limited Edition Sneakers">
+      <button class="nav-arrow prev" id="prevBtn" aria-label="Previous">
+        <img src="images/icon-previous.svg" alt="Previous">
+      </button>
+      <button class="nav-arrow next" id="nextBtn" aria-label="Next">
+        <img src="images/icon-next.svg" alt="Next">
+      </button>
+    </div>
+    <div class="thumbnails" id="thumbnailsDesktop"></div>
+  </div>
+
+  <!-- product informations -->
+  <div class="product-info">
+    <p class="brand">Sneaker Company</p>
+    <h1 class="product-name">Fall Limited Edition Sneakers</h1>
+    <p class="product-desc">These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they'll withstand everything the weather can offer.</p>
+    <div class="pricing">
+      <div class="price-row">
+        <span class="current-price">$125.00</span>
+        <span class="badge">50%</span>
+      </div>
+      <span class="original-price">$250.00</span>
+    </div>
+    <div class="cart-controls">
+      <div class="quantity-ctrl">
+        <button class="qty-btn" id="qtyMinus">
+          <img src="images/icon-minus.svg" alt="Decrease quantity">
+        </button>
+        <span class="qty-val" id="qtyVal">0</span>
+        <button class="qty-btn" id="qtyPlus">
+          <img src="images/icon-plus.svg" alt="Increase quantity">
+        </button>
+      </div>
+      <button class="btn-add" id="addToCartBtn">
+        <img src="images/icon-cart.svg" alt="" class="btn-cart-icon">
+        Add to cart
+      </button>
+    </div>
+  </div>
+</main>
+
+<!-- lighttbox -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lightboxClose">
+      <img src="images/icon-close.svg" alt="Close lightbox">
+    </button>
+    <div class="lightbox-main">
+      <img id="lightboxImg" src="" alt="Sneaker">
+      <button class="lightbox-arrow prev" id="lbPrev">
+        <img src="images/icon-previous.svg" alt="Previous">
+      </button>
+      <button class="lightbox-arrow next" id="lbNext">
+        <img src="images/icon-next.svg" alt="Next">
+      </button>
+    </div>
+    <div class="lightbox-thumbs" id="lightboxThumbs"></div>
+  </div>
+</div>
+
+<div id="image-data" style="display:none"
+  data-images="images/image-product-1.jpg,images/image-product-2.jpg,images/image-product-3.jpg,images/image-product-4.jpg"
+  data-thumbs="images/image-product-1-thumbnail.jpg,images/image-product-2-thumbnail.jpg,images/image-product-3-thumbnail.jpg,images/image-product-4-thumbnail.jpg"
+></div>
+
+<script src="script.js"></script>
+</body>
+</html>
